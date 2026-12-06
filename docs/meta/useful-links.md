@@ -112,7 +112,7 @@ Published by the community:
 ### Launchers & Version Switchers
 
 -   [BedrockLauncher](https://bedrocklauncher.github.io/) (Windows)
--   [LeviLauncher](https://levilauncher.levimc.org/) (Windows) / [LeviLaunchroid](https://levilaunchroid.levimc.org/) (Android)
+-   [LeviLauncher](https://levilauncher.levimc.org/) (Windows) / [LeviLauncher Android](https://github.com/LiteLDev/LeviLauncher-Android) (Android)
 -   [mcpelauncher](https://minecraft-linux.github.io/) (Linux & macOS)
 
 ## Web Tools
